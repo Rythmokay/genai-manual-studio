@@ -1,0 +1,9 @@
+target/
+frontend/
+.git/
+.env
+.env.*
+*.pdf
+*.cdr
+*.log
+.DS_Store

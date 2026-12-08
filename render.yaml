@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: genai-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: GENAI_HOST
+        value: 0.0.0.0
+      - key: GENAI_PROVIDER
+        value: glm
+      - key: GLM_BASE_URL
+        value: https://api.z.ai/api/paas/v4
+      - key: GLM_MODEL
+        value: glm-4-flash
+      - key: GLM_API_KEY
+        sync: false
+      - key: RUST_LOG
+        value: info,genai_server=info

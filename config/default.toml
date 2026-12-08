@@ -1,0 +1,24 @@
+[provider]
+kind = "mock"
+default_model = "gpt-4o-mini"
+embedding_model = "text-embedding-3-small"
+timeout_secs = 60
+max_retries = 3
+retry_base_delay_ms = 250
+
+[agent]
+max_iterations = 8
+default_temperature = 0.2
+max_tokens = 2048
+system_prompt = "You are a precise, helpful AI engineering assistant. Use available tools when needed and verify facts before answering."
+
+[rag]
+chunk_size = 512
+chunk_overlap = 64
+top_k = 4
+min_score = 0.25
+
+[server]
+host = "127.0.0.1"
+port = 8080
+request_timeout_secs = 90

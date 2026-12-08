@@ -1,0 +1,10 @@
+/target
+Cargo.lock
+.env
+.env.local
+.vercel
+*.log
+*.db
+*.db-journal
+*.db-wal
+.DS_Store

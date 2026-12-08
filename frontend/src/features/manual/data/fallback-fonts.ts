@@ -1,0 +1,41 @@
+export interface GoogleFontMeta {
+  family: string;
+  category: string;
+}
+
+export const FALLBACK_GOOGLE_FONTS: GoogleFontMeta[] = [
+  { family: "Inter", category: "Sans Serif" },
+  { family: "Plus Jakarta Sans", category: "Sans Serif" },
+  { family: "Roboto", category: "Sans Serif" },
+  { family: "Poppins", category: "Sans Serif" },
+  { family: "Montserrat", category: "Sans Serif" },
+  { family: "Open Sans", category: "Sans Serif" },
+  { family: "Lato", category: "Sans Serif" },
+  { family: "DM Sans", category: "Sans Serif" },
+  { family: "Space Grotesk", category: "Sans Serif" },
+  { family: "Outfit", category: "Sans Serif" },
+  { family: "Work Sans", category: "Sans Serif" },
+  { family: "Nunito", category: "Sans Serif" },
+  { family: "Manrope", category: "Sans Serif" },
+  { family: "Sora", category: "Sans Serif" },
+  { family: "Oswald", category: "Sans Serif" },
+  { family: "Raleway", category: "Sans Serif" },
+  { family: "Merriweather", category: "Serif" },
+  { family: "Playfair Display", category: "Serif" },
+  { family: "Lora", category: "Serif" },
+  { family: "PT Serif", category: "Serif" },
+  { family: "Source Serif 4", category: "Serif" },
+  { family: "Libre Baskerville", category: "Serif" },
+  { family: "Crimson Pro", category: "Serif" },
+  { family: "EB Garamond", category: "Serif" },
+  { family: "JetBrains Mono", category: "Monospace" },
+  { family: "Fira Code", category: "Monospace" },
+  { family: "IBM Plex Mono", category: "Monospace" },
+  { family: "Roboto Mono", category: "Monospace" },
+  { family: "Space Mono", category: "Monospace" },
+  { family: "Source Code Pro", category: "Monospace" },
+  { family: "Bebas Neue", category: "Display" },
+  { family: "Syne", category: "Display" },
+  { family: "Righteous", category: "Display" },
+  { family: "Dancing Script", category: "Handwriting" },
+];

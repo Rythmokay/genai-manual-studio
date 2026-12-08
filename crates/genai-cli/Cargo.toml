@@ -1,0 +1,24 @@
+[package]
+name = "genai-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Developer & operator CLI for running chat, tool-calling agents, RAG pipelines, and the API server."
+
+[lints]
+workspace = true
+
+[dependencies]
+clap.workspace = true
+dotenvy.workspace = true
+futures.workspace = true
+genai-agent.workspace = true
+genai-core.workspace = true
+genai-providers.workspace = true
+genai-rag.workspace = true
+genai-server.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
